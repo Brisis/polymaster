@@ -1,0 +1,32 @@
+{
+  "name": "poly-master",
+  "version": "1.0.0",
+  "description": "Automated trading bot for Polymarket Bitcoin Up/Down markets",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": [
+    "polymarket",
+    "bitcoin",
+    "trading",
+    "bot",
+    "prediction-markets"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@polymarket/clob-client": "^5.2.1",
+    "axios": "^1.6.0",
+    "dotenv": "^16.3.1",
+    "ethers": "^5.7.2",
+    "ws": "^8.19.0"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}
